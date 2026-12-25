@@ -2,21 +2,20 @@
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
-Entry for the make.fun bounty **"Funniest One-Line World Prediction for 2030"**:
-one funny, eerily plausible prediction about daily life in 2030, in a single
-line of 1–180 characters.
+A one-line world prediction for the make.fun bounty
+[u-bryanphan-funniest-one-line-world-prediction-for-183889e0](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0).
+
+## The line
 
 > By 2030, my landlord's presence sensor bills me $22 every time I sneeze, because the lease counts a sneeze as an unregistered guest.
 
-## Why this line
+132 characters, within the 1–180 character limit, on a single line.
 
-Smart-home sensors, per-occupant lease fees, and automated billing already
-exist separately; by 2030 they only need to meet in one apartment. A presence
-sensor that hears a second burst of life, a lease that monetizes "guests,"
-and a tenant too congested to argue with the invoice — the joke is that
-nothing in it requires new technology, only new paperwork. The $22 fee is
-small enough to be believable and large enough to hurt, which is exactly the
-price range of modern annoyance.
+## How it works
+
+`main.py` holds the prediction as a constant, asserts that it is 1–180
+characters long and contains no newline, creates `/output` if needed, and
+writes the line plus a trailing newline to `/output/entry.txt`.
 
 ## Run
 
@@ -25,9 +24,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` asserts the line is 1–180 characters with no embedded newline,
-creates `/output` if needed, and writes the line plus a trailing newline to
-`/output/entry.txt`.
+No dependencies beyond the Python 3 standard library.
 
 ## License
 
